@@ -1,26 +1,14 @@
-# REHASHD - Maison de Parfum (showcase website)
+# REHASHD — Brand Portfolio Website
 
-A single-page showcase website for REHASHD, a premium Indian maison de parfum
-(five parfums: Cool Hour, Gulty Hour, Elysian, Million Hour, Most Desired).
+Final project for the IIMBx Website Development course (BBA DBE): a responsive, mobile-first brand portfolio for the luxury maison REHASHD — its brand image, voice, parfum collection and what is next.
 
-Built as the Website Development final project (IIMBx BBA DBE, Batch 3).
+- Live site: https://arnav123-ux.github.io/rehashd-website/
+- Instagram: https://www.instagram.com/rehashd_com
 
-## Structure
+## Files
+- `index.html` — single-page portfolio (hero, brand image, brand voice, collection, future, contact)
+- `style.css` — responsive styles (desktop grid + mobile layout)
+- `script.js` — mobile menu toggle, product-card reveal animation, contact form handler
+- brand imagery at the repo root (hero, five parfums, logo)
 
-- `index.html` - single page: Home (hero), The Collection (products), The Maison (about), Contact
-- `style.css` - light, typography-led luxury styling, fully responsive with a mobile menu
-- `script.js` - mobile menu, contact form (mailto compose), scroll reveal
-- `logo.png`, `hero.webp`, `*.webp` - brand assets (owned by REHASHD, used with permission)
-
-## Stack
-
-Plain HTML, CSS and JavaScript. No frameworks, no build step.
-
-## Hosting
-
-Hosted free on GitHub Pages.
-
-## Links
-
-- Live showcase site: https://arnav123-ux.github.io/rehashd-website/
-- The maison's store: https://rehashd.com
+Built with HTML, CSS and JavaScript, with AI assistance, and hosted on GitHub Pages.
