@@ -322,3 +322,8 @@ footer p { color: var(--muted); font-size: 13px; }
 }
 .image-grid > * { min-width: 0; }
 .image-mark img { width: 100%; height: auto; }
+
+/* ---------- spacing fixes ---------- */
+#voice .pillars { margin-top: 22px; }
+.future-panel .body-copy + .body-copy { margin-top: 12px; }
+.future-panel .pillars { margin-top: 18px; }
